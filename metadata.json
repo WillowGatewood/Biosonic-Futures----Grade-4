@@ -1,0 +1,6 @@
+{
+  "name": "Veggie String Synth",
+  "description": "A real-time music generator that transforms produce into string ensemble sounds.",
+  "requestFramePermissions": [],
+  "prompt": ""
+}
